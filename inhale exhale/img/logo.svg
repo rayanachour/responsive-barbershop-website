@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="Inhale Exhale Philly">
+  <circle cx="100" cy="100" r="100" fill="#0a0a09"/>
+  <circle cx="100" cy="100" r="93" fill="none" stroke="#c4b48a" stroke-width="0.6" opacity="0.45"/>
+  <text x="100" y="88" text-anchor="middle" fill="#c9b07a" font-family="Georgia, 'Times New Roman', serif" font-size="22" letter-spacing="4">INHALE</text>
+  <text x="100" y="116" text-anchor="middle" fill="#d8c9a0" font-family="Georgia, 'Times New Roman', serif" font-size="22" letter-spacing="3.2">EXHALE</text>
+  <text x="100" y="138" text-anchor="middle" fill="#9aaa78" font-family="Georgia, 'Times New Roman', serif" font-size="8" letter-spacing="6">PHILLY</text>
+</svg>

@@ -7,8 +7,8 @@
 
   /*========== Colors ==========*/
   /*Color mode HSL(hue, saturation, lightness)*/
-  --first-color: hsl(28, 95%, 60%);
-  --first-color-alt: hsl(28, 95%, 56%);
+  --first-color: hsl(348, 58%, 62%);
+  --first-color-alt: hsl(348, 58%, 56%);
   --beige-color: hsl(40, 45%, 86%);
   --beige-color-light: hsl(40, 45%, 94%);
   --beige-color-alt: hsl(40, 35%, 72%);
@@ -292,6 +292,9 @@ img {
 
 .home__logo {
   width: 120px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 50%;
   margin-inline: auto;
   margin-bottom: 1rem;
 }
@@ -904,6 +907,7 @@ img {
 
   .home__logo {
     width: 150px;
+    height: 150px;
   }
 
   .home__description {
@@ -1036,7 +1040,8 @@ img {
   }
 
   .expert__content {
-    grid-template-columns: repeat(4, 262px);
+    grid-template-columns: repeat(3, 262px);
+    justify-content: center;
   }
 
   .expert__card {
