@@ -2,199 +2,225 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Numidia Algeria | Algerian Kitchen in South Philly</title>
-  <meta name="description" content="House-made merguez, generous platters, and Friday Algerian couscous at 2340 S Hemberger St in South Philadelphia. Explore the menu, order, or find directions.">
+  <meta name="description" content="House-made merguez, grilled platters, and Algerian couscous every Friday at 2340 S Hemberger St in South Philadelphia. See the menu, order, or get directions.">
+  <!-- TODO(owner): remove this robots line at the official launch so Google can list the site. -->
   <meta name="robots" content="noindex, nofollow">
-  <meta name="theme-color" content="#102820">
-  <meta property="og:title" content="Numidia Algeria | An Algerian Kitchen in South Philly">
-  <meta property="og:description" content="House-made merguez, generous platters, and Friday couscous on South Hemberger Street.">
+  <meta name="theme-color" content="#0f2a22">
+  <meta property="og:title" content="Numidia Algeria | From Algeria, with love.">
+  <meta property="og:description" content="House-made merguez, grilled platters, and couscous every Friday in South Philadelphia.">
   <meta property="og:type" content="website">
-  <link rel="icon" type="image/svg+xml" href="./img/favicon.svg">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&amp;family=Manrope:wght@400;600;700;800&amp;display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="./styles.css">
-  <script src="./site.js" defer></script>
+  <!-- TODO(owner): once the domain is chosen, make this a full https:// address so link previews show the picture. -->
+  <meta property="og:image" content="img/share.jpg">
+  <link rel="icon" type="image/svg+xml" href="img/favicon.svg">
+  <link rel="preload" href="fonts/rakkas-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/figtree-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <script src="table.js" defer></script>
+  <script src="site.js" defer></script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Restaurant",
+    "name": "Numidia Algeria",
+    "servesCuisine": "Algerian",
+    "telephone": "+1-215-271-0151",
+    "address": {"@type": "PostalAddress", "streetAddress": "2340 S Hemberger St", "addressLocality": "Philadelphia", "addressRegion": "PA", "postalCode": "19145", "addressCountry": "US"},
+    "geo": {"@type": "GeoCoordinates", "latitude": 39.92285, "longitude": -75.1847},
+    "openingHoursSpecification": [
+      {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Saturday", "Sunday", "Monday", "Tuesday", "Wednesday", "Thursday"], "opens": "07:00", "closes": "23:59"},
+      {"@type": "OpeningHoursSpecification", "dayOfWeek": "Friday", "opens": "07:00", "closes": "12:30"},
+      {"@type": "OpeningHoursSpecification", "dayOfWeek": "Friday", "opens": "14:00", "closes": "23:59"}
+    ]
+  }
+  </script>
 </head>
 <body>
   <svg class="sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
     <symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"/></symbol>
-    <symbol id="external" viewBox="0 0 24 24"><path d="M6 18 18 6M8 6h10v10"/></symbol>
     <symbol id="pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 11-8 11S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></symbol>
     <symbol id="phone" viewBox="0 0 24 24"><path d="M7 3H4a1 1 0 0 0-1 1c0 9.4 7.6 17 17 17a1 1 0 0 0 1-1v-3l-5-2-2 2c-3-1.6-5.4-4-7-7l2-2-2-5Z"/></symbol>
     <symbol id="bag" viewBox="0 0 24 24"><path d="M5 8h14l2 13H3L5 8Zm4 1V6a3 3 0 1 1 6 0v3"/></symbol>
-    <symbol id="hamburger" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+    <symbol id="copy" viewBox="0 0 24 24"><path d="M9 9h11v11H9zM15 5V4H4v11h1"/></symbol>
+    <symbol id="person" viewBox="0 0 24 24"><circle cx="10" cy="8" r="4"/><path d="M3 20c.6-4 3.2-6 7-6 1.5 0 2.800.3 3.800.9M18 14v7M14.500 17.500h7"/></symbol>
+    <symbol id="hamburger" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
     <symbol id="close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+    <symbol id="tile-star" viewBox="0 0 48 48"><path class="t-a" d="M0 0h48v48H0z"/><path class="t-b" d="M9 9h30v30H9z"/><path class="t-b" d="M24 2.800 45.200 24 24 45.200 2.800 24z"/><path class="t-c" d="M16 16h16v16H16z"/><path class="t-c" d="M24 12.700 35.300 24 24 35.300 12.700 24z"/><circle class="t-a" cx="24" cy="24" r="4.500"/></symbol>
+    <symbol id="tile-petal" viewBox="0 0 48 48"><path class="t-c" d="M0 0h48v48H0z"/><path class="t-b" d="M0 0q30 6 24 24Q6 30 0 0ZM48 0q-30 6-24 24 18 6 24-24ZM0 48q6-30 24-24 6 18-24 24ZM48 48q-6-30-24-24-6 18 24 24Z"/><path class="t-a" d="M24 15 33 24 24 33 15 24z"/></symbol>
+    <symbol id="tile-gem" viewBox="0 0 48 48"><path class="t-b" d="M0 0h48v48H0z"/><path class="t-c" d="M24 0 48 24 24 48 0 24z"/><path class="t-a" d="M24 9 39 24 24 39 9 24z"/><path class="t-c" d="M24 17 31 24 24 31 17 24z"/><path class="t-a" d="M0 0h10L0 10zM48 0v10L38 0zM0 48V38l10 10zM48 48H38l10-10z"/></symbol>
   </svg>
   <a class="skip" href="#main">Skip to content</a>
 
   <header class="header">
     <div class="wrap header-inner">
-      <a class="brand" href="#top" aria-label="Numidia Algeria home">
-        <span>Numidia</span><small>Algeria</small>
-      </a>
+      <!-- TODO(owner): send your logo file (SVG or a large PNG) and it goes here. -->
+      <a class="brand" href="#top" aria-label="Numidia Algeria home">Numidia</a>
+      <a class="status" href="#visit" data-open-badge hidden><span class="status-dot" aria-hidden="true"></span><span><span data-open-text></span><span class="status-more" data-open-more></span></span></a>
       <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" hidden>
         <span class="sr-only">Menu</span>
-        <svg class="open-icon"><use href="#hamburger"/></svg><svg class="close-icon"><use href="#close"/></svg>
+        <svg class="open-icon" aria-hidden="true"><use href="#hamburger"/></svg><svg class="close-icon" aria-hidden="true"><use href="#close"/></svg>
       </button>
       <nav class="nav" id="primary-nav" aria-label="Main navigation">
         <a href="#menu">The menu</a>
         <a href="#friday">Friday couscous</a>
         <a href="#visit">Visit</a>
-        <a class="button button-gold" href="https://www.ubereats.com/store/numidia-algeria/sOkV9OTXV9GSr6K1v5PlIg">Order online <svg aria-hidden="true"><use href="#external"/></svg></a>
+        <a class="button button-gold" href="https://www.ubereats.com/store/numidia-algeria/sOkV9OTXV9GSr6K1v5PlIg">Order online</a>
       </nav>
     </div>
   </header>
 
   <main id="main">
     <section class="hero" id="top" aria-labelledby="hero-title">
-      <div class="wrap hero-grid">
+      <canvas class="cloth" aria-hidden="true"></canvas>
+      <div class="glaze" aria-hidden="true"></div>
+      <div class="dishes">
+        <img class="dish dish-board" src="img/board-sm.webp" srcset="img/board-sm.webp 500w, img/board.webp 1000w" sizes="(min-width: 60rem) 40vw, 62vw" width="1000" height="1115" alt="Wooden board of grilled merguez, fries, and salad">
+        <img class="dish dish-plate" src="img/plate-sm.webp" srcset="img/plate-sm.webp 500w, img/plate.webp 1000w" sizes="(min-width: 60rem) 34vw, 58vw" width="1000" height="955" fetchpriority="high" alt="Blue-rimmed plate of tomato stew with green olives and herbs">
+        <img class="dish dish-sweet" src="img/sweet-sm.webp" srcset="img/sweet-sm.webp 380w, img/sweet.webp 760w" sizes="(min-width: 60rem) 22vw, 38vw" width="760" height="756" alt="Round pastry topped with almonds, cashews, and pistachio">
+      </div>
+      <div class="wrap hero-wrap">
         <div class="hero-copy">
-          <p class="eyebrow">Algerian kitchen <span>/</span> South Philly</p>
-          <h1 id="hero-title">From Algeria,<br><em>with love.</em></h1>
-          <p class="hero-description">House-made merguez, generous platters, and Friday couscous on South Hemberger Street.</p>
+          <h1 id="hero-title"><span class="line"><span>From Algeria,</span></span> <span class="line line-gold"><span>with love.</span></span></h1>
+          <p class="lead">House-made merguez, grilled platters, and couscous every Friday, on South Hemberger Street in South Philly.</p>
           <div class="buttons">
-            <a class="button button-gold" href="#menu">Explore the menu <svg aria-hidden="true"><use href="#arrow"/></svg></a>
-            <a class="button button-outline" href="https://www.google.com/maps/dir/?api=1&amp;destination=2340%20S%20Hemberger%20St%2C%20Philadelphia%2C%20PA%2019145">Get directions <svg aria-hidden="true"><use href="#external"/></svg></a>
+            <a class="button button-gold button-big" href="https://www.ubereats.com/store/numidia-algeria/sOkV9OTXV9GSr6K1v5PlIg"><svg aria-hidden="true"><use href="#bag"/></svg> Order online</a>
+            <a class="button button-outline button-big" href="https://www.google.com/maps/dir/?api=1&amp;destination=2340%20S%20Hemberger%20St%2C%20Philadelphia%2C%20PA%2019145"><svg aria-hidden="true"><use href="#pin"/></svg> Directions</a>
           </div>
         </div>
-        <figure class="hero-image">
-          <img src="./img/table-800.webp" srcset="./img/table-480.webp 480w, ./img/table-800.webp 800w" sizes="(min-width: 77rem) 690px, (min-width: 53.75rem) 55vw, 100vw" width="800" height="602" fetchpriority="high" alt="Numidia’s grilled platters, salad, fries, and bread on a patterned table">
-          <figcaption class="eyebrow">At the table</figcaption>
-        </figure>
-      </div>
-      <div class="tile-strip" aria-hidden="true"></div>
-    </section>
-
-    <section class="favorites section" aria-labelledby="favorites-title">
-      <div class="wrap">
-        <div class="section-heading centered">
-          <p class="eyebrow">From the kitchen</p>
-          <h2 id="favorites-title">What to order first.</h2>
-          <p>From a quick sandwich to a full table.</p>
-        </div>
-        <div class="cards">
-          <a class="food-card" href="#sandwiches" data-menu-jump="sandwiches">
-            <img src="./img/sandwich.webp" width="540" height="340" loading="lazy" alt="A grilled sandwich with fries and olives">
-            <div class="card-copy">
-              <p class="eyebrow">01 <span>/</span> Sandwiches</p>
-              <h3>Merguez &amp; more</h3>
-              <p>Hot sandwiches with fresh-cut fries.</p>
-              <svg aria-hidden="true"><use href="#external"/></svg>
-            </div>
-          </a>
-          <a class="food-card" href="#platters" data-menu-jump="platters">
-            <img src="./img/grill.webp" width="540" height="340" loading="lazy" alt="Grilled merguez with fries, olives, and salad">
-            <div class="card-copy">
-              <p class="eyebrow">02 <span>/</span> From the grill</p>
-              <h3>Grilled platters</h3>
-              <p>Merguez, steak, and generous sides.</p>
-              <svg aria-hidden="true"><use href="#external"/></svg>
-            </div>
-          </a>
-          <a class="food-card" href="#specialties" data-menu-jump="specialties">
-            <img src="./img/special.webp" width="540" height="340" loading="lazy" alt="A tomato-based dish with eggs and herbs">
-            <div class="card-copy">
-              <p class="eyebrow">03 <span>/</span> House specials</p>
-              <h3>Algerian classics</h3>
-              <p>See what’s on the menu this week.</p>
-              <svg aria-hidden="true"><use href="#external"/></svg>
-            </div>
-          </a>
-        </div>
       </div>
     </section>
 
-    <section class="menu section" id="menu" aria-labelledby="menu-title">
-      <div class="wrap">
-        <div class="section-heading">
-          <p class="eyebrow">The Numidia menu</p>
+    <section class="kitchen" aria-labelledby="kitchen-title">
+      <div class="wrap kitchen-grid">
+        <a class="shot shot-tall" href="#sandwiches" data-menu-jump="sandwiches">
+          <img src="img/merguez-640.webp" srcset="img/merguez-640.webp 640w, img/merguez-1200.webp 1200w" sizes="(min-width: 60rem) 42vw, 92vw" width="1200" height="1500" loading="lazy" alt="Merguez sandwich with olives and fresh-cut fries, close up">
+          <span>Sandwiches <svg aria-hidden="true"><use href="#arrow"/></svg></span>
+        </a>
+        <div class="kitchen-copy">
+          <h2 id="kitchen-title">Start with the merguez.</h2>
+          <p>The sausage is made in house, grilled over an open flame, and tucked into a toasted roll with chopped salad. The fries are cut fresh.</p>
+        </div>
+        <a class="shot shot-grill" href="#platters" data-menu-jump="platters">
+          <img src="img/grill-480.webp" srcset="img/grill-480.webp 480w, img/grill-900.webp 900w" sizes="(min-width: 60rem) 26vw, 46vw" width="900" height="900" loading="lazy" alt="Grilled merguez on a wooden board beside griddled flatbread">
+          <span>Platters <svg aria-hidden="true"><use href="#arrow"/></svg></span>
+        </a>
+        <a class="shot shot-sweet" href="#sweets" data-menu-jump="sweets">
+          <img src="img/sweets-480.webp" srcset="img/sweets-480.webp 480w, img/sweets-900.webp 900w" sizes="(min-width: 60rem) 26vw, 46vw" width="900" height="900" loading="lazy" alt="Two round pastries decorated with rings of nuts">
+          <span>Sweets <svg aria-hidden="true"><use href="#arrow"/></svg></span>
+        </a>
+      </div>
+    </section>
+
+    <section class="menu" id="menu" aria-labelledby="menu-title">
+      <div class="wrap menu-grid">
+        <div class="menu-side">
           <h2 id="menu-title" tabindex="-1">Find your usual.</h2>
-          <p>A few favorites from the grill, the kitchen, and the pastry case.</p>
-        </div>
-        <div class="filters" role="group" aria-label="Filter menu" hidden>
-          <button type="button" data-filter="all" aria-pressed="true" aria-controls="menu-items">All highlights</button>
-          <button type="button" data-filter="sandwiches" aria-pressed="false" aria-controls="menu-items">Sandwiches</button>
-          <button type="button" data-filter="platters" aria-pressed="false" aria-controls="menu-items">Platters</button>
-          <button type="button" data-filter="specialties" aria-pressed="false" aria-controls="menu-items">Specialties</button>
-          <button type="button" data-filter="sweets" aria-pressed="false" aria-controls="menu-items">Sweets &amp; drinks</button>
-        </div>
-        <p class="sr-only" id="menu-status" role="status"></p>
-        <ul class="menu-items" id="menu-items">
-          <li id="sandwiches" data-category="sandwiches"><h3>Merguez Sandwich</h3><p>House-made merguez with chopped salad and fresh-cut fries.</p></li>
-          <li id="platters" data-category="platters"><h3>Royal Platter</h3><p>Steak, liver, merguez, fries omelette, and salad.</p></li>
-          <li data-category="sandwiches"><h3>Algerian Burger</h3><p>Numidia’s take on a burger, served with fries.</p></li>
-          <li id="specialties" data-category="specialties"><h3>Adjaa Merguez</h3><p>A house specialty with merguez.</p></li>
-          <li data-category="sandwiches"><h3>Chicken Shawarma</h3><p>Marinated chicken with warm spices.</p></li>
-          <li data-category="platters"><h3>Thursday Sardine Platter</h3><p>Fresh Mediterranean sardines, served on Thursdays.</p></li>
-          <li data-category="sandwiches"><h3>Algerian Taco Wrap</h3><p>A griddled wrap, Algerian-style.</p></li>
-          <li data-category="specialties"><h3>Friday Algerian Couscous</h3><p>A weekly special. Call ahead for availability.</p></li>
-          <li data-category="sweets"><h3>Mille-feuille</h3><p>Layers of flaky pastry and cream.</p></li>
-          <li data-category="sweets"><h3>Espresso &amp; Tea</h3><p>Something warm to finish your meal.</p></li>
-        </ul>
-        <div class="menu-tail">
-          <a class="button button-gold" href="https://www.ubereats.com/store/numidia-algeria/sOkV9OTXV9GSr6K1v5PlIg">See the full delivery menu <svg aria-hidden="true"><use href="#external"/></svg></a>
-          <p>Check Uber Eats for current prices and availability.</p>
-        </div>
-      </div>
-    </section>
-
-    <section class="friday section" id="friday" aria-labelledby="friday-title">
-      <div class="wrap friday-grid">
-        <figure class="friday-image">
-          <img src="./img/bread.webp" width="640" height="620" alt="Rounds of bread stacked at Numidia" loading="lazy">
-          <figcaption class="eyebrow">Bread at Numidia</figcaption>
-        </figure>
-        <div class="section-heading">
-          <p class="eyebrow">The Friday special</p>
-          <h2 id="friday-title">Friday means<br><em>couscous.</em></h2>
-          <p>Numidia serves Algerian couscous on Fridays. Call ahead to check availability.</p>
-          <a class="button button-dark" href="tel:+12152710151"><svg aria-hidden="true"><use href="#phone"/></svg> Call Numidia</a>
-        </div>
-      </div>
-    </section>
-
-    <section class="visit section" id="visit" aria-labelledby="visit-title">
-      <div class="wrap visit-grid">
-        <div>
-          <div class="section-heading">
-            <p class="eyebrow">Come find us</p>
-            <h2 id="visit-title">See you in<br>South Philly.</h2>
+          <div class="today" data-today hidden>
+            <svg class="tile" aria-hidden="true"><use href="#tile-star"/></svg>
+            <p class="today-day" data-today-day></p>
+            <p class="today-title" data-today-title></p>
+            <p data-today-text></p>
+            <p class="today-hours" data-today-hours></p>
           </div>
+        </div>
+        <div class="menu-main">
+          <div class="filters" role="group" aria-label="Filter menu" hidden>
+            <button type="button" data-filter="all" aria-pressed="true" aria-controls="menu-items">Everything</button>
+            <button type="button" data-filter="sandwiches" aria-pressed="false" aria-controls="menu-items">Sandwiches</button>
+            <button type="button" data-filter="platters" aria-pressed="false" aria-controls="menu-items">Platters</button>
+            <button type="button" data-filter="specialties" aria-pressed="false" aria-controls="menu-items">Specialties</button>
+            <button type="button" data-filter="sweets" aria-pressed="false" aria-controls="menu-items">Sweets &amp; drinks</button>
+          </div>
+          <p class="sr-only" id="menu-status" role="status"></p>
+          <!-- TODO(owner): confirm these dishes and descriptions. Prices, and halal, vegetarian or
+               allergy tags, are left out on purpose until you confirm them.
+               To give a dish a photo, copy the <details> pattern used by Merguez Sandwich. -->
+          <ul class="menu-items" id="menu-items">
+            <li id="sandwiches" data-category="sandwiches">
+              <details>
+                <summary><svg class="tile" aria-hidden="true"><use href="#tile-star"/></svg><h3>Merguez Sandwich</h3><span class="desc">House-made merguez with chopped salad and fresh-cut fries.</span><img class="thumb" src="img/merguez-640.webp" width="640" height="800" loading="lazy" alt=""><span class="sr-only">Show photo</span></summary>
+                <img class="reveal" src="img/merguez-1200.webp" width="1200" height="1500" loading="lazy" alt="Merguez sandwich with black and green olives and fries">
+              </details>
+            </li>
+            <li data-category="sandwiches"><div class="row"><svg class="tile" aria-hidden="true"><use href="#tile-petal"/></svg><h3>Algerian Burger</h3><p class="desc">Numidia’s take on a burger, served with fries.</p></div></li>
+            <li data-category="sandwiches"><div class="row"><svg class="tile" aria-hidden="true"><use href="#tile-gem"/></svg><h3>Chicken Shawarma</h3><p class="desc">Marinated chicken with warm spices.</p></div></li>
+            <li data-category="sandwiches">
+              <details>
+                <!-- TODO(owner): confirm this photo is the Algerian Taco Wrap. -->
+                <summary><svg class="tile" aria-hidden="true"><use href="#tile-star"/></svg><h3>Algerian Taco Wrap</h3><span class="desc">A griddled wrap, Algerian-style.</span><img class="thumb" src="img/wrap-680.webp" width="680" height="383" loading="lazy" alt=""><span class="sr-only">Show photo</span></summary>
+                <img class="reveal" src="img/wrap-680.webp" width="680" height="383" loading="lazy" alt="Griddled wrap cut in half, with fries and two sauces">
+              </details>
+            </li>
+            <li id="platters" data-category="platters"><div class="row"><svg class="tile" aria-hidden="true"><use href="#tile-petal"/></svg><h3>Royal Platter</h3><p class="desc">Steak, liver, merguez, fries omelette, and salad.</p></div></li>
+            <li data-category="platters" data-day="4"><div class="row"><svg class="tile" aria-hidden="true"><use href="#tile-gem"/></svg><h3>Sardine Platter</h3><p class="desc">Fresh Mediterranean sardines.</p><span class="day">Thursdays</span></div></li>
+            <li id="specialties" data-category="specialties"><div class="row"><svg class="tile" aria-hidden="true"><use href="#tile-star"/></svg><h3>Adjaa Merguez</h3><p class="desc">A house specialty with merguez.</p></div></li>
+            <li data-category="specialties" data-day="5"><div class="row"><svg class="tile" aria-hidden="true"><use href="#tile-petal"/></svg><h3>Algerian Couscous</h3><p class="desc">The Friday special. Call ahead for a portion.</p><span class="day">Fridays</span></div></li>
+            <li id="sweets" data-category="sweets"><div class="row"><svg class="tile" aria-hidden="true"><use href="#tile-gem"/></svg><h3>Mille-feuille</h3><p class="desc">Layers of flaky pastry and cream.</p></div></li>
+            <li data-category="sweets"><div class="row"><svg class="tile" aria-hidden="true"><use href="#tile-star"/></svg><h3>Espresso &amp; Tea</h3><p class="desc">Something warm to finish your meal.</p></div></li>
+          </ul>
+          <p class="menu-tail"><a href="https://www.ubereats.com/store/numidia-algeria/sOkV9OTXV9GSr6K1v5PlIg">See the full menu and prices on Uber Eats</a></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="friday" id="friday" aria-labelledby="friday-title">
+      <div class="wrap friday-grid">
+        <div class="friday-copy">
+          <h2 id="friday-title">Friday is for couscous.</h2>
+          <!-- TODO(owner): confirm that you take couscous reservations by phone, and what time it is served. -->
+          <p class="friday-text">One day a week, Numidia makes Algerian couscous. Call ahead and ask them to keep a portion for you.</p>
+          <div class="countdown" data-countdown hidden>
+            <p data-countdown-label>Until the doors open on Friday</p>
+            <p class="count" data-count></p>
+          </div>
+          <a class="button button-cream button-big" href="tel:+12152710151"><svg aria-hidden="true"><use href="#phone"/></svg> Call to reserve a portion</a>
+        </div>
+        <!-- TODO(owner): a photo of your own couscous would be even better here. -->
+        <svg class="couscous" viewBox="0 0 600 600" aria-hidden="true"><circle cx="300" cy="300" r="292" class="p-shadow"/><circle cx="300" cy="300" r="286" class="p-base"/><g class="rim" data-day="6"><path d="M186.4 48.5A276 276 0 0 1 413.6 48.5L391.4 97.7A222 222 0 0 0 208.6 97.7Z"/><path class="rim-gem" transform="translate(218.9 64.6) rotate(-19)" d="M0-15 8 0 0 15-8 0Z"/><path class="rim-gem" transform="translate(381.1 64.6) rotate(19)" d="M0-15 8 0 0 15-8 0Z"/><text transform="translate(300.0 51.0) rotate(-0.0)" dy=".35em">Sat</text></g><g class="rim" data-day="0"><path d="M425.8 54.3A276 276 0 0 1 567.5 232.0L515.2 245.3A222 222 0 0 0 401.2 102.4Z"/><path class="rim-gem" transform="translate(433.5 89.8) rotate(32)" d="M0-15 8 0 0 15-8 0Z"/><path class="rim-gem" transform="translate(534.6 216.6) rotate(70)" d="M0-15 8 0 0 15-8 0Z"/><text transform="translate(494.7 144.8) rotate(51.4)" dy=".35em">Sun</text></g><g class="rim" data-day="1"><path d="M570.5 245.2A276 276 0 0 1 519.9 466.8L476.9 434.1A222 222 0 0 0 517.6 255.9Z"/><path class="rim-gem" transform="translate(547.6 273.4) rotate(84)" d="M0-15 8 0 0 15-8 0Z"/><path class="rim-gem" transform="translate(511.5 431.4) rotate(122)" d="M0-15 8 0 0 15-8 0Z"/><text transform="translate(542.8 355.4) rotate(282.9)" dy=".35em">Mon</text></g><g class="rim" data-day="2"><path d="M511.5 477.3A276 276 0 0 1 306.7 575.9L305.4 521.9A222 222 0 0 0 470.1 442.6Z"/><path class="rim-gem" transform="translate(475.2 476.9) rotate(135)" d="M0-15 8 0 0 15-8 0Z"/><path class="rim-gem" transform="translate(329.1 547.3) rotate(173)" d="M0-15 8 0 0 15-8 0Z"/><text transform="translate(408.0 524.3) rotate(334.3)" dy=".35em">Tue</text></g><g class="rim" data-day="3"><path d="M293.3 575.9A276 276 0 0 1 88.5 477.3L129.9 442.6A222 222 0 0 0 294.6 521.9Z"/><path class="rim-gem" transform="translate(270.9 547.3) rotate(187)" d="M0-15 8 0 0 15-8 0Z"/><path class="rim-gem" transform="translate(124.8 476.9) rotate(225)" d="M0-15 8 0 0 15-8 0Z"/><text transform="translate(192.0 524.3) rotate(385.7)" dy=".35em">Wed</text></g><g class="rim" data-day="4"><path d="M80.1 466.8A276 276 0 0 1 29.5 245.2L82.4 255.9A222 222 0 0 0 123.1 434.1Z"/><path class="rim-gem" transform="translate(88.5 431.4) rotate(238)" d="M0-15 8 0 0 15-8 0Z"/><path class="rim-gem" transform="translate(52.4 273.4) rotate(276)" d="M0-15 8 0 0 15-8 0Z"/><text transform="translate(57.2 355.4) rotate(437.1)" dy=".35em">Thu</text></g><g class="rim" data-day="5"><path d="M32.5 232.0A276 276 0 0 1 174.2 54.3L198.8 102.4A222 222 0 0 0 84.8 245.3Z"/><path class="rim-gem" transform="translate(65.4 216.6) rotate(290)" d="M0-15 8 0 0 15-8 0Z"/><path class="rim-gem" transform="translate(166.5 89.8) rotate(328)" d="M0-15 8 0 0 15-8 0Z"/><text transform="translate(105.3 144.8) rotate(308.6)" dy=".35em">Fri</text></g><circle cx="300" cy="300" r="210" class="grain"/><path class="grain-dots" d="M360 221h.1M406 228h.1M330 343h.1M115 239h.1M475 269h.1M447 325h.1M352 234h.1M259 216h.1M127 236h.1M470 237h.1M219 379h.1M163 194h.1M399 137h.1M161 375h.1M430 237h.1M374 182h.1M153 170h.1M443 347h.1M215 474h.1M144 190h.1M375 424h.1M366 443h.1M377 328h.1M349 124h.1M269 331h.1M277 405h.1M416 377h.1M491 232h.1M425 262h.1M459 327h.1M179 302h.1M259 407h.1M414 145h.1M350 293h.1M182 433h.1M386 348h.1M322 383h.1M260 314h.1M246 116h.1M257 131h.1M327 307h.1M103 268h.1M255 178h.1M154 234h.1M403 260h.1M402 211h.1M270 178h.1M307 183h.1M338 279h.1M436 417h.1M363 210h.1M392 479h.1M334 214h.1M342 277h.1M435 202h.1M302 341h.1M298 199h.1M287 370h.1M396 450h.1M328 500h.1M353 385h.1M319 334h.1M235 222h.1M302 485h.1M336 301h.1M396 274h.1M229 233h.1M324 228h.1M222 479h.1M416 466h.1M141 409h.1M120 306h.1M379 181h.1M234 235h.1M212 129h.1M202 365h.1M158 413h.1M268 480h.1M149 364h.1M251 207h.1M389 123h.1M252 106h.1M346 140h.1M438 166h.1M127 399h.1M343 275h.1M232 447h.1M223 143h.1M302 205h.1M316 106h.1M426 158h.1M121 262h.1M241 481h.1M482 243h.1M445 381h.1M110 272h.1M277 437h.1M307 268h.1M311 456h.1M181 447h.1M357 349h.1M274 476h.1M282 289h.1M394 141h.1M402 410h.1M467 368h.1M308 398h.1M412 135h.1M253 350h.1M285 490h.1M196 216h.1M373 137h.1M480 236h.1M204 242h.1M174 261h.1M241 242h.1M369 250h.1M421 375h.1M215 177h.1M306 129h.1M268 409h.1M162 330h.1M365 174h.1M218 242h.1M179 287h.1M156 441h.1M194 429h.1M241 203h.1M227 182h.1M217 224h.1M183 437h.1M404 214h.1M436 415h.1M423 189h.1M346 264h.1M464 220h.1M439 434h.1M424 391h.1M389 167h.1M250 181h.1M229 349h.1M410 336h.1M304 269h.1M127 205h.1M130 236h.1M466 192h.1M305 455h.1M242 158h.1M265 126h.1M243 340h.1M133 305h.1M161 222h.1M251 200h.1M225 405h.1M116 355h.1M412 286h.1M217 381h.1M180 137h.1M375 404h.1M479 339h.1M311 170h.1M278 384h.1M188 427h.1M263 183h.1M433 211h.1M291 248h.1M203 123h.1M446 360h.1M361 303h.1M258 214h.1M111 267h.1M378 294h.1M264 195h.1M221 279h.1M251 460h.1M498 315h.1M423 219h.1M313 238h.1M379 218h.1M298 250h.1M231 216h.1M131 320h.1M252 143h.1M113 336h.1M157 353h.1M244 463h.1M419 219h.1M318 486h.1M346 274h.1M490 307h.1M184 353h.1M466 389h.1M359 412h.1M276 276h.1M293 273h.1M366 256h.1M133 217h.1M268 392h.1M163 328h.1M222 260h.1M105 355h.1M225 120h.1M198 228h.1M203 458h.1M255 349h.1M482 366h.1M202 170h.1M336 147h.1M461 306h.1M140 399h.1M231 211h.1M436 385h.1M183 156h.1M172 157h.1M144 352h.1M273 456h.1M461 422h.1M244 313h.1M259 437h.1M457 300h.1M339 218h.1M202 149h.1M413 174h.1M122 207h.1M301 155h.1M170 433h.1M318 141h.1M337 130h.1M411 214h.1M222 206h.1M139 229h.1M371 385h.1M334 146h.1M280 171h.1M166 185h.1M197 340h.1M127 351h.1M420 239h.1M282 279h.1M493 332h.1M397 447h.1M165 212h.1M221 384h.1M293 402h.1M335 303h.1M244 207h.1M226 296h.1M295 240h.1M345 231h.1M262 215h.1M195 172h.1M394 192h.1M333 414h.1M475 199h.1M216 245h.1M288 233h.1M255 401h.1M209 162h.1M254 268h.1M216 317h.1M267 296h.1M383 277h.1M334 317h.1M288 184h.1M419 404h.1M478 205h.1M274 209h.1M119 380h.1M371 112h.1M115 355h.1M162 208h.1M362 280h.1M310 375h.1M262 445h.1M178 305h.1M114 290h.1M332 277h.1M395 293h.1M445 247h.1M433 389h.1M182 332h.1M484 228h.1M286 181h.1M316 208h.1M221 260h.1M235 139h.1M337 162h.1M190 322h.1M398 219h.1M328 421h.1M340 414h.1M314 226h.1M121 320h.1M387 201h.1M260 403h.1M322 491h.1M266 497h.1M243 365h.1M208 428h.1M325 129h.1M172 258h.1M320 227h.1M385 319h.1M423 353h.1M442 222h.1M193 354h.1M262 155h.1M496 310h.1M272 414h.1M412 400h.1M478 238h.1M395 198h.1M192 457h.1M458 175h.1M202 440h.1M258 280h.1M392 134h.1M108 257h.1M257 452h.1M337 203h.1M196 207h.1M316 391h.1M199 339h.1M171 148h.1M354 394h.1M298 310h.1M145 195h.1M322 350h.1M326 351h.1M490 341h.1M248 121h.1M475 245h.1M209 128h.1M313 98h.1M312 303h.1M367 430h.1M252 339h.1M179 413h.1M256 438h.1M366 145h.1M401 212h.1M235 295h.1M398 362h.1M244 391h.1M246 344h.1M285 248h.1M220 291h.1M368 434h.1M387 371h.1M273 475h.1M449 298h.1M441 223h.1M185 382h.1M227 431h.1M444 247h.1M118 380h.1M252 134h.1M418 368h.1M402 345h.1M402 345h.1M309 392h.1M381 374h.1M452 366h.1M120 245h.1M200 241h.1M348 230h.1M342 102h.1M289 290h.1M291 306h.1M449 274h.1M279 202h.1M427 293h.1M166 315h.1M358 207h.1M403 151h.1M301 252h.1M381 485h.1M238 463h.1M467 411h.1M191 350h.1M304 303h.1M222 459h.1M245 169h.1M167 316h.1M366 191h.1M423 269h.1M333 308h.1M319 369h.1M126 291h.1M474 379h.1M193 173h.1M234 191h.1M269 243h.1M276 111h.1M121 345h.1M169 327h.1M213 469h.1M227 158h.1M393 355h.1M273 272h.1M158 375h.1M391 260h.1M202 199h.1M357 407h.1M191 227h.1M247 253h.1M279 307h.1M334 474h.1M472 333h.1M359 349h.1M198 322h.1M171 381h.1M102 271h.1M266 123h.1M105 310h.1M294 420h.1M128 260h.1M108 309h.1M466 305h.1M448 238h.1"/><g class="carrot" transform="translate(300.0 178.0) rotate(0)"><path d="M-17-62Q0-76 17-62L9 62Q0 72-9 62Z"/><path class="veg-line" d="M-8-38h13M-6-10h12M-4 18h9"/></g><g class="courgette" transform="translate(386.3 213.7) rotate(45)"><path d="M-18-58Q-18-72 0-72T18-58V54Q18 68 0 68T-18 54Z"/><path class="veg-line" d="M-7-56V54M7-56V54"/></g><g class="carrot" transform="translate(422.0 300.0) rotate(90)"><path d="M-17-62Q0-76 17-62L9 62Q0 72-9 62Z"/><path class="veg-line" d="M-8-38h13M-6-10h12M-4 18h9"/></g><g class="courgette" transform="translate(386.3 386.3) rotate(135)"><path d="M-18-58Q-18-72 0-72T18-58V54Q18 68 0 68T-18 54Z"/><path class="veg-line" d="M-7-56V54M7-56V54"/></g><g class="carrot" transform="translate(300.0 422.0) rotate(180)"><path d="M-17-62Q0-76 17-62L9 62Q0 72-9 62Z"/><path class="veg-line" d="M-8-38h13M-6-10h12M-4 18h9"/></g><g class="courgette" transform="translate(213.7 386.3) rotate(225)"><path d="M-18-58Q-18-72 0-72T18-58V54Q18 68 0 68T-18 54Z"/><path class="veg-line" d="M-7-56V54M7-56V54"/></g><g class="carrot" transform="translate(178.0 300.0) rotate(270)"><path d="M-17-62Q0-76 17-62L9 62Q0 72-9 62Z"/><path class="veg-line" d="M-8-38h13M-6-10h12M-4 18h9"/></g><g class="courgette" transform="translate(213.7 213.7) rotate(315)"><path d="M-18-58Q-18-72 0-72T18-58V54Q18 68 0 68T-18 54Z"/><path class="veg-line" d="M-7-56V54M7-56V54"/></g><circle class="pea" cx="336.3" cy="117.6" r="10"/><circle class="pea" cx="398.9" cy="152.0" r="10"/><circle class="pea" cx="454.7" cy="196.7" r="10"/><circle class="pea" cx="474.6" cy="265.3" r="10"/><circle class="pea" cx="482.4" cy="336.3" r="10"/><circle class="pea" cx="448.0" cy="398.9" r="10"/><circle class="pea" cx="403.3" cy="454.7" r="10"/><circle class="pea" cx="334.7" cy="474.6" r="10"/><circle class="pea" cx="263.7" cy="482.4" r="10"/><circle class="pea" cx="201.1" cy="448.0" r="10"/><circle class="pea" cx="145.3" cy="403.3" r="10"/><circle class="pea" cx="125.4" cy="334.7" r="10"/><circle class="pea" cx="117.6" cy="263.7" r="10"/><circle class="pea" cx="152.0" cy="201.1" r="10"/><circle class="pea" cx="196.7" cy="145.3" r="10"/><circle class="pea" cx="265.3" cy="125.4" r="10"/><circle class="pea" cx="300.0" cy="260.0" r="11"/><circle class="pea" cx="325.7" cy="269.4" r="11"/><circle class="pea" cx="339.4" cy="293.1" r="11"/><circle class="pea" cx="334.6" cy="320.0" r="11"/><circle class="pea" cx="313.7" cy="337.6" r="11"/><circle class="pea" cx="286.3" cy="337.6" r="11"/><circle class="pea" cx="265.4" cy="320.0" r="11"/><circle class="pea" cx="260.6" cy="293.1" r="11"/><circle class="pea" cx="274.3" cy="269.4" r="11"/><circle class="pea" cx="300.0" cy="280.0" r="11"/><circle class="pea" cx="319.0" cy="293.8" r="11"/><circle class="pea" cx="311.8" cy="316.2" r="11"/><circle class="pea" cx="288.2" cy="316.2" r="11"/><circle class="pea" cx="281.0" cy="293.8" r="11"/><circle class="pea" cx="300.0" cy="300.0" r="11"/></svg>
+      </div>
+    </section>
+
+    <section class="visit" id="visit" aria-labelledby="visit-title">
+      <div class="wrap visit-grid">
+        <div class="visit-copy">
+          <h2 id="visit-title">Come eat with us.</h2>
+          <p class="status status-large" data-open-badge hidden><span class="status-dot" aria-hidden="true"></span><span><span data-open-text></span><span class="status-more" data-open-more></span></span></p>
           <address>
-            <strong>2340 S Hemberger St</strong><br>
-            Philadelphia, PA 19145<br>
+            <span id="address">2340 S Hemberger St<br>Philadelphia, PA 19145</span>
             <a href="tel:+12152710151">(215) 271-0151</a>
           </address>
-          <div class="hours">
-            <p class="eyebrow">Hours</p>
-            <dl>
-              <div><dt>Saturday–Thursday</dt><dd>7 AM–midnight</dd></div>
-              <div><dt>Friday</dt><dd>7 AM–12:30 PM<br>2 PM–midnight</dd></div>
-            </dl>
+          <!-- The "Open now" badge reads these hours. Change data-hours (24-hour clock) and the visible text together. -->
+          <dl class="hours">
+            <div data-days="6 0 1 2 3 4" data-hours="07:00-24:00"><dt>Saturday to Thursday</dt><dd>7 AM–midnight</dd></div>
+            <div data-days="5" data-hours="07:00-12:30 14:00-24:00"><dt>Friday</dt><dd>7 AM–12:30 PM<br>2 PM–midnight</dd></div>
+          </dl>
+          <div class="buttons">
+            <a class="button button-gold" href="https://www.google.com/maps/dir/?api=1&amp;destination=2340%20S%20Hemberger%20St%2C%20Philadelphia%2C%20PA%2019145"><svg aria-hidden="true"><use href="#pin"/></svg> Directions</a>
+            <button class="button button-outline" type="button" data-copy hidden><svg aria-hidden="true"><use href="#copy"/></svg> <span data-copy-label>Copy address</span></button>
+            <a class="button button-outline" href="numidia.vcf" download><svg aria-hidden="true"><use href="#person"/></svg> Add to contacts</a>
           </div>
-          <a class="button button-dark" href="https://www.google.com/maps/dir/?api=1&amp;destination=2340%20S%20Hemberger%20St%2C%20Philadelphia%2C%20PA%2019145">Get directions <svg aria-hidden="true"><use href="#external"/></svg></a>
+          <p class="sr-only" role="status" data-copy-status></p>
         </div>
         <figure class="map">
-          <a class="map-link" aria-label="Get directions to Numidia Algeria" href="https://www.google.com/maps/dir/?api=1&amp;destination=2340%20S%20Hemberger%20St%2C%20Philadelphia%2C%20PA%2019145">
-            <img src="./img/map.webp" width="532" height="330" loading="lazy" alt="">
-            <span class="map-marker"><span>Numidia Algeria</span><svg aria-hidden="true"><use href="#pin"/></svg></span>
+          <a href="https://www.google.com/maps/dir/?api=1&amp;destination=2340%20S%20Hemberger%20St%2C%20Philadelphia%2C%20PA%2019145" aria-label="Get directions to Numidia Algeria, near Passyunk Avenue and Ritner Street">
+            <svg class="map-art" viewBox="0 0 1000 760" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path class="park" d="M690 752L690 752ZM342 -46L342 -46ZM308 422L308 422ZM-49 84L-49 84Z"/><path class="st" d="M73 252L-5 240M201 69L41 42L24 41L-25 60M-74 -57L-25 60M350 -52L287 336M864 184L845 312M790 776L814 629M103 257L101 266L18 326L15 329L14 343M668 56L517 30M1347 -1179L1256 -642L1056 570L1015 813M790 -1606L622 -600L615 -550L613 -506L598 -455L463 356M992 659L1017 511M944 801L968 655M1039 364L1054 261M1003 4L829 -25M-31 220L-128 289M353 250L771 319M-62 331L-62 318L-59 314L18 258L22 244M938 47L898 299M845 634L868 486M510 74L660 99M433 -38L456 -183M358 400L407 106M973 504L949 652M1008 272L1009 282L997 357M427 262L402 407M772 19L819 -269M601 140L560 380M624 -6L672 -295M24 41L-23 -78M1072 468L930 444M140 310L287 336M166 751L180 742M578 590L1181 691M937 400L1080 424M294 288L168 267M330 246L379 -47M156 217L330 246M456 397L455 403M847 940L1058 -327M41 42L52 31L54 24L72 -86L76 -123M751 -134L729 11M680 304L729 11M478 -31L501 -175M1162 235L1150 231L1112 224L864 184M797 626L822 478M848 325L822 478M772 19L722 311M893 337L868 486M455 403L403 711M180 742L257 686L288 495M403 711L376 876M845 312L848 325L853 330L997 357L1608 459M554 736L257 686M1584 606L453 416M1730 933L554 736M1019 208L1045 63M288 495L298 440M864 184L326 92M864 184L889 38M463 356L456 397M168 267L148 265M306 392L330 246M330 246L353 250M278 387L270 433L271 446M287 336L314 341M-25 60L-91 87L-117 100M-31 220L-64 172M-5 240L-16 238L-22 233L-31 220M148 265L73 252M450 113L427 262M298 440L306 392M287 336L278 387M402 407L404 414"/><path class="rd" d="M278 387L128 360M115 449L118 463L129 475M141 362L438 -1414M146 393L141 362M115 449L109 465L99 479M884 -355L770 330M1045 63L995 56L379 -47M141 362L126 394M770 330L670 925M530 886L615 367M615 367L677 3M194 -9L140 310L133 360L115 449M251 -345L194 -9M202 64L244 -185L271 -362M134 473L146 393L202 64M128 360L44 347M44 347L-41 334M402 407L306 392M306 392L278 387M134 478L134 473M133 487L134 478M134 478L144 485M129 475L134 478M677 3L734 -336"/><path class="ave" d="M12 518L3 502M-5 521L60 606L133 707M-47 466L-38 486L-35 500L-33 515L-34 538M-28 484L-34 467L-48 443L-155 294M-34 538L-38 570L-76 794M180 742L78 604M166 751L190 785L219 814L233 827L267 848L306 864L324 868M298 440L278 445M615 367L499 395L455 403M-25 538L-23 507L-28 484M349 427L298 440M1109 248L770 330M455 403L404 414M-88 541L-15 523M99 479L90 481M133 707L166 751M44 559L12 518M378 861L316 850L298 844L265 831L244 818L227 804L213 791L202 774M202 774L180 742M404 414L349 427M12 518L40 512L114 491M-19 507L-5 521M-5 521L12 518M-19 507L-49 515M62 488L29 496M29 496L3 502M129 475L99 479M114 491L144 485M134 473L129 475M770 330L615 367M78 604L44 559M271 446L265 448M188 467L168 465L134 473M265 448L244 453M3 502L-19 507M244 453L203 463M-60 751L-25 538M-15 523L-5 521M90 481L62 488M203 463L188 467M144 485L171 478L188 467M278 445L271 446"/><path class="home" d="M556 132L514 380L514 392M627 -302L579 -14"/><text class="big" transform="translate(244 453) rotate(-14)" dy=".34em">Passyunk Ave</text><text class="big" transform="translate(770 330) rotate(-13)" dy=".34em">Passyunk Ave</text><text class="" transform="translate(713 460) rotate(10)" dy=".34em">Ritner St</text><text class="" transform="translate(187 150) rotate(-81)" dy=".34em">S 25th St</text><text class="" transform="translate(577 600) rotate(-81)" dy=".34em">S 22nd St</text><text class="big" transform="translate(378 861) rotate(10)" dy=".34em">Oregon Ave</text><text class="" transform="translate(253 233) rotate(9)" dy=".34em">Wolf St</text><text class="" transform="translate(278 556) rotate(-81)" dy=".34em">S 24th St</text><text class="" transform="translate(521 221) rotate(-80)" dy=".34em">S Hemberger St</text><text class="" transform="translate(911 557) rotate(-81)" dy=".34em">S 20th St</text></svg>
+            <span class="map-pin" aria-hidden="true"><b>Numidia</b><svg class="tile"><use href="#tile-star"/></svg></span>
           </a>
-          <figcaption>© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a></figcaption>
+          <figcaption>Map data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a></figcaption>
         </figure>
       </div>
     </section>
   </main>
 
   <footer class="footer">
-    <div class="tile-strip" aria-hidden="true"></div>
     <div class="wrap footer-inner">
-      <a class="brand" href="#top" aria-label="Numidia Algeria home"><span>Numidia</span><small>Algeria</small></a>
-      <p>2340 S Hemberger St · South Philadelphia<br><a href="tel:+12152710151">(215) 271-0151</a></p>
+      <p class="footer-name">Numidia <span lang="ar" dir="rtl">نوميديا</span></p>
+      <p>2340 S Hemberger St, South Philadelphia<br><a href="tel:+12152710151">(215) 271-0151</a></p>
+      <!-- TODO(owner): approve these photos, or send your own. -->
       <details class="credits">
         <summary>Photo credits</summary>
-        <p>Food photography: <a href="https://www.zabihah.com/restaurants/59738145-16a6-4b44-9d8c-a22af7783699/numidia-algeria-philadelphia-pa">Zabihah restaurant gallery</a>. Bread photo: <a href="https://www.restaurantji.com/pa/philadelphia/numidia-/gallery/">Restaurantji gallery</a>.</p>
+        <p>Photos of Numidia’s food from the <a href="https://www.zabihah.com/restaurants/59738145-16a6-4b44-9d8c-a22af7783699/numidia-algeria-philadelphia-pa">Zabihah</a> and <a href="https://www.restaurantji.com/pa/philadelphia/numidia-/gallery/">Restaurantji</a> galleries.</p>
       </details>
     </div>
   </footer>
